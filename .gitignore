@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Large raw datasets
+Data/Raw/ecommerce_events_2019_Oct.csv.csv
+Data/Raw/ecommerce_events_2019_Nov.csv.csv
+
+# Large processed datasets
+Data/Processed/clean_events.csv
+Data/Processed/combined_events.csv
+
+# Power BI
+*.pbix.autosave
+
+# Windows
+Thumbs.db
+Desktop.ini
